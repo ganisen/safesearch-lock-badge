@@ -94,6 +94,7 @@ scripts/
   update-domains.js    writes them into manifest.json
   package.js           builds the store zip
 test/             node:test + jsdom
+store/            Chrome Web Store screenshots (1280x800)
 PRIVACY.md        privacy policy for the store listing
 ```
 
@@ -141,7 +142,8 @@ line, no leading dot) and run `npm run domains`.
    the `_metadata/` folder Chrome creates when loading unpacked.
 3. Upload the zip in the Developer Dashboard. Use the Permissions table above
    for the permission justifications and link `PRIVACY.md` as the privacy
-   policy. Screenshots must not show explicit searches.
+   policy. Screenshots are in `store/`; replacements must not show explicit
+   searches.
 
 Every update goes through review, so a selector fix can take days to reach
 users.
