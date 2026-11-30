@@ -1,0 +1,24 @@
+/* Google's class names are obfuscated and rotate. These hooks were stable
+   as of 2026-11:
+   - #oFNiHe wraps the Filter/Off/Blur row; chips carry data-key=filter|off|blur.
+   - The "SafeSearch is locked" banner (shown when Chrome's ForceGoogleSafeSearch
+     policy is on) carries data-notice=SAFESEARCH_LOCKED.
+   - The "Results hidden by SafeSearch" card (Videos tab, empty results) has no
+     data attributes; its only stable hook is the Learn more link to /safesearch. */
+#oFNiHe:has([data-key="off"]),
+#oFNiHe:has([data-psd-safe-search-state]),
+#oFNiHe:has([data-notice^="SAFESEARCH"]),
+[data-notice^="SAFESEARCH"],
+.mnr-c:has(a[href*="/safesearch"]),
+#botstuff > div > div:has(a[href*="/safesearch"]) {
+  display: none !important;
+}
+
+.ssb-badge {
+  margin: 12px 0 16px;
+}
+.ssb-badge img {
+  display: block;
+  height: 25px;
+  width: auto;
+}

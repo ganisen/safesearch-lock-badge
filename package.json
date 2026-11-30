@@ -1,0 +1,14 @@
+{
+  "name": "safesearch-lock-badge",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Chrome extension; the extension itself is src/. This file only exists for tests.",
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "package": "npm test && node scripts/package.js",
+    "domains": "node scripts/update-domains.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}

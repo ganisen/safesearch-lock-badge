@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 13px system-ui, sans-serif; width: 300px; margin: 12px; }
+  h1 { font-size: 14px; margin: 0 0 8px; }
+  label { display: block; margin-bottom: 4px; }
+  input { box-sizing: border-box; width: 100%; padding: 6px; font: inherit; }
+  .row { display: flex; gap: 6px; margin-top: 8px; }
+  button { flex: 1; padding: 6px; font: inherit; cursor: pointer; }
+  #preview { margin-top: 10px; min-height: 25px; }
+  #preview img { max-width: 100%; display: block; }
+  #status { margin-top: 6px; color: GrayText; min-height: 1em; }
+</style>
+</head>
+<body>
+  <h1>SafeSearch Lock Badge</h1>
+  <label for="badge">NoFap badge number or link</label>
+  <input id="badge" placeholder="Badge number or trackerapi.nofap.com link" autocomplete="off">
+  <div class="row">
+    <button id="save">Save</button>
+    <button id="clear">Clear</button>
+  </div>
+  <div id="preview"></div>
+  <div id="status"></div>
+  <script src="lib.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
