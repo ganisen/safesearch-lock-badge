@@ -94,7 +94,7 @@ scripts/
   update-domains.js    writes them into manifest.json
   package.js           builds the store zip
 test/             node:test + jsdom
-store/            Chrome Web Store screenshots (1280x800)
+store/            Chrome Web Store screenshots and listing text
 PRIVACY.md        privacy policy for the store listing
 ```
 
